@@ -4,7 +4,7 @@
 
 I work with Python and Django REST Framework to build APIs, and with JavaScript, TypeScript, React, and Next.js to build web applications.
 
-[Portfolio](https://firdavs28033.github.io/portfolio/) · [Email](mailto:burgutlochin11@gmail.com) · [Telegram](https://t.me/Firdavs_Abdurasulov)
+[Portfolio](https://firdavs28033.github.io/portfolio/) · [Email](mailto:firdavslabs@gmail.com)
 
 ## Selected projects
 
